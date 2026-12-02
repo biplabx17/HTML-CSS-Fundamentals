@@ -1,0 +1,91 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Main Heading */
+h1 {
+    text-align: center;
+    color: white;
+    margin: 20px 0;
+}
+
+/* Headings */
+h2, h3 {
+    color: #4b3f72;
+    margin-bottom: 15px;
+}
+
+/* Paragraph */
+p {
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+/* Links */
+a {
+    color: #5b4bdb;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #e84393;
+    text-decoration: underline;
+}
+
+/* Buttons */
+button {
+    background-color: #5b4bdb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e84393;
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Container */
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+}
